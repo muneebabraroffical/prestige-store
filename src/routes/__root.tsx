@@ -77,14 +77,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "ShopRise.pk — Pakistan's Premium Online Marketplace" },
+      { name: "description", content: "Shop electronics, fashion, home, beauty and more from trusted Pakistani brands. Free delivery, easy returns, COD available." },
+      { name: "author", content: "ShopRise" },
+      { property: "og:title", content: "ShopRise.pk — Pakistan's Premium Online Marketplace" },
+      { property: "og:description", content: "Shop electronics, fashion, home, beauty and more — trusted brands, fast delivery." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
