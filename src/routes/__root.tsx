@@ -81,9 +81,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "Shop electronics, fashion, home, beauty and more from trusted Pakistani brands. Free delivery, easy returns, COD available." },
       { name: "author", content: "ShopRise" },
       { property: "og:title", content: "ShopRise.pk — Pakistan's Premium Online Marketplace" },
-      { property: "og:description", content: "Shop electronics, fashion, home, beauty and more — trusted brands, fast delivery." },
+      { property: "og:description", content: "Shop electronics, fashion, home, beauty and more from trusted Pakistani brands. Free delivery, easy returns, COD available." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:title", content: "ShopRise.pk — Pakistan's Premium Online Marketplace" },
+      { name: "twitter:description", content: "Shop electronics, fashion, home, beauty and more from trusted Pakistani brands. Free delivery, easy returns, COD available." },
     ],
     links: [
       {
