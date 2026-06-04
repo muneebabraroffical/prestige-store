@@ -86,6 +86,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary" },
       { name: "twitter:title", content: "ShopRise.pk — Pakistan's Premium Online Marketplace" },
       { name: "twitter:description", content: "Shop electronics, fashion, home, beauty and more from trusted Pakistani brands. Free delivery, easy returns, COD available." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/52cc98cd-1f92-403d-86c8-2d6fea4db210/id-preview-a8834232--839e441e-f6af-4231-ae29-13aaf611f278.lovable.app-1780555695986.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/52cc98cd-1f92-403d-86c8-2d6fea4db210/id-preview-a8834232--839e441e-f6af-4231-ae29-13aaf611f278.lovable.app-1780555695986.png" },
     ],
     links: [
       {
