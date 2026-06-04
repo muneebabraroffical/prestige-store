@@ -29,7 +29,7 @@ function Index() {
   const trending = useMemo(() => products.filter((p) => p.tags.includes("trending")).slice(0, 5), [products]);
   const best = useMemo(() => products.filter((p) => p.tags.includes("bestseller")).slice(0, 5), [products]);
   const fresh = useMemo(() => products.filter((p) => p.tags.includes("new")).slice(0, 5), [products]);
-  const recommended = useMemo(() => [...products].sort(() => Math.random() - 0.5).slice(0, 5), [products]);
+  const recommended = useMemo(() => products.slice().reverse().slice(0, 5), [products]);
   const recent = useMemo(
     () => recentIds.map((id) => products.find((p) => p.id === id)).filter(Boolean).slice(0, 5) as typeof products,
     [recentIds, products]
